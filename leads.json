@@ -1,5 +1,25 @@
 [
 {
+"title": "Cycle Counter",
+"company": "Sensient Technologies Corporation",
+"pay": "$26.56/hr (more than $25.25/hr)",
+"city": "Turlock, CA",
+"posted": "2026-12-02",
+"first_seen": "2026-12-02T08:15:07-08:00",
+"url": "https://www.linkedin.com/jobs/view/cycle-counter-at-sensient-technologies-corporation-4495151101",
+"employment_type": "Full-time"
+},
+{
+"title": "Downline Material Handler I",
+"company": "SunOpta",
+"pay": "$24.25/hr + $2/hr night diff (base less than $25.25/hr; nights $26.25)",
+"city": "Modesto, CA (SunOpta plant)",
+"posted": "2026-12-01",
+"first_seen": "2026-12-02T08:15:07-08:00",
+"url": "https://www.linkedin.com/jobs/view/downline-material-handler-i-at-sunopta-4497093576",
+"employment_type": "Full-time, nights 6pm-6:30am 2-2-3"
+},
+{
 "title": "Order Picker/Packer",
 "company": "PRODINGER",
 "pay": "$22–$25/hr",
@@ -388,15 +408,5 @@
 "first_seen": "2026-11-03T08:10:13-08:00",
 "url": "https://www.linkedin.com/jobs/view/operator-at-darling-ingredients-4486453467",
 "employment_type": "Full-time"
-},
-{
-"title": "Driver Check in Associate - USBL - US",
-"company": "Sysco",
-"pay": "$19.09–$28.61/hr",
-"city": "Modesto, CA",
-"posted": "2026-10-31",
-"first_seen": "2026-11-01T08:24:39-08:00",
-"url": "https://www.linkedin.com/jobs/view/driver-check-in-associate-usbl-us-at-sysco-4485912521",
-"employment_type": "Full-time, entry level"
 }
 ]
