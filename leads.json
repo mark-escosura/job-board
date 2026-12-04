@@ -1,5 +1,25 @@
 [
 {
+"title": "General Production - Cook I",
+"company": "Foster Farms",
+"pay": "$17.40/hr (less than $25.25/hr)",
+"city": "Turlock, CA",
+"posted": "2026-12-03",
+"first_seen": "2026-12-04T08:30:35-08:00",
+"url": "https://www.linkedin.com/jobs/view/general-production-cook-i-at-foster-farms-4495753405",
+"employment_type": "Full-time, night shift, entry level"
+},
+{
+"title": "Operations Filler Operator I",
+"company": "SunOpta",
+"pay": "$28.75/hr + $2/hr night diff (more than $25.25/hr; nights $30.75)",
+"city": "Modesto, CA (SunOpta plant)",
+"posted": "2026-12-03",
+"first_seen": "2026-12-04T08:30:35-08:00",
+"url": "https://www.linkedin.com/jobs/view/operations-filler-operator-i-at-sunopta-4498257019",
+"employment_type": "Full-time, nights 6pm-6:30am 2-2-3, entry level"
+},
+{
 "title": "General Production - Slicer Loader",
 "company": "Foster Farms",
 "pay": "$17.05/hr (less than $25.25/hr)",
@@ -417,16 +437,6 @@
 "posted": "2026-11-03",
 "first_seen": "2026-11-04T08:03:14-08:00",
 "url": "https://www.linkedin.com/jobs/view/warehouse-coordinator-at-ryder-system-inc-4486304360",
-"employment_type": "Full-time"
-},
-{
-"title": "Operator",
-"company": "Darling Ingredients",
-"pay": "$20–$35/hr",
-"city": "Crows Landing, CA",
-"posted": "2026-11-02",
-"first_seen": "2026-11-03T08:10:13-08:00",
-"url": "https://www.linkedin.com/jobs/view/operator-at-darling-ingredients-4486453467",
 "employment_type": "Full-time"
 }
 ]
