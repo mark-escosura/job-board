@@ -1,5 +1,25 @@
 [
 {
+"title": "Warehouse Associate",
+"company": "Imperial Brady",
+"pay": null,
+"city": "Modesto, CA",
+"posted": "2026-12-07",
+"first_seen": "2026-12-08T08:25:59-08:00",
+"url": "https://www.linkedin.com/jobs/view/warehouse-associate-at-imperial-brady-4496841098",
+"employment_type": "Full-time, entry level; 2:00pm-10:30pm Mon-Fri; description is Warehouse Order Selector"
+},
+{
+"title": "Process Operator 1",
+"company": "Darling Ingredients",
+"pay": null,
+"city": "Turlock, CA",
+"posted": "2026-12-07",
+"first_seen": "2026-12-08T08:25:59-08:00",
+"url": "https://www.linkedin.com/jobs/view/process-operator-1-at-darling-ingredients-4499448165",
+"employment_type": "Full-time, entry level"
+},
+{
 "title": "General Production - Cook I",
 "company": "Foster Farms",
 "pay": "$17.40/hr (less than $25.25/hr)",
@@ -307,16 +327,6 @@
 "posted": "2026-11-10",
 "first_seen": "2026-11-10T08:13:46-08:00",
 "url": "https://www.linkedin.com/jobs/view/pasteurizer-operator-at-foster-farms-4487983266",
-"employment_type": "Full-time"
-},
-{
-"title": "Commodities & Inventory Clerk",
-"company": "A Hiring Company",
-"pay": "$23.88–$29.88/hr (range straddles $25.25/hr)",
-"city": "Modesto, CA",
-"posted": "2026-11-06",
-"first_seen": "2026-11-07T08:09:09-08:00",
-"url": "https://www.linkedin.com/jobs/view/commodities-inventory-clerk-at-a-hiring-company-4487370291",
 "employment_type": "Full-time"
 }
 ]
